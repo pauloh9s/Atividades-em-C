@@ -39,8 +39,26 @@ int main()
       multi = num * i;
       printf("%d x %d = %d\n", num, i, multi);
    }
+
+      //Q-5
+   printf("\n");
+      int nota1, nota2, nota3, media;
+      printf("Digite a primeira nota do aluno: ");
+      scanf("%d", &nota1);
+      printf("Digite a segunda nota do aluno: ");
+      scanf("%d", &nota2);
+        printf("Digite a terceira nota do aluno: ");
+      scanf("%d", &nota3);
+       media = (nota1 + nota2 + nota3)/3;
+      printf("A media final do aluno e: %d\n", media);
+      if ( media >= 7 ){
+         printf ("O aluno esta APROVADO!");
+      } else {
+         printf ("O aluno esta REPROVADO");
+      }
    return 0;
 }
+
 
 
 
