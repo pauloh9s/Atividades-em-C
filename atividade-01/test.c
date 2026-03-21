@@ -9,7 +9,7 @@ int main()
    printf("Ola %s! Seja Bem-Vindo(a)!", &nome);
 
    // Q-2
-   printf("\n");
+   printf("---------------------------------\n");
    int a, b, soma;
 
    printf("digite o primeiro numero: ");
@@ -20,7 +20,7 @@ int main()
    printf("o resultado desses dois numeros e: %d", soma);
 
    //Q-3
-   printf("\n");
+   printf("---------------------------------\n");
    int y;
    printf("digite um numero: ");
    scanf("%d", &y);
@@ -31,7 +31,7 @@ int main()
    }
 
    //Q-4
-   printf("\n");
+   printf("---------------------------------\n");
     int multi, num;
    printf("Digite o numero para multiplicar: ");
    scanf("%d", &num);
@@ -41,7 +41,7 @@ int main()
    }
 
       //Q-5
-   printf("\n");
+   printf("---------------------------------\n");
       int nota1, nota2, nota3, media;
       printf("Digite a primeira nota do aluno: ");
       scanf("%d", &nota1);
@@ -56,6 +56,35 @@ int main()
       } else {
          printf ("O aluno esta REPROVADO");
       }
+
+      //Q-6
+      printf("---------------------------------\n");
+
+      for(int i = 1; i <= 100; i++){
+         printf("%d\n", i);
+      }
+
+      //Q-7
+      printf("---------------------------------\n");
+      int valores[5];
+      int maior = 0;
+      printf("Insira o primeiro numero: ");
+      scanf("%d", &valores[0]);
+      printf("Insira o segundo numero: ");
+      scanf("%d", &valores[1]);
+      printf("Insira o terceiro numero: ");
+      scanf("%d", &valores[2]);
+      printf("Insira o quarto numero: ");
+      scanf("%d", &valores[3]);
+      printf("Insira o quinto numero: ");
+      scanf("%d", &valores[4]);
+
+      for(int i = 0; i < 5; i++){
+         if(valores[i] > maior){
+            maior = valores[i];
+         }
+      }
+      printf("Maior numero: %d", maior);
    return 0;
 }
 
