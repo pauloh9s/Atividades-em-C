@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Paulo/Desktop/Workspace/C/atividade-01",
-      "program": "c:/Users/Paulo/Desktop/Workspace/C/atividade-01/build/Debug/outDebug",
+      "cwd": "c:/Users/Paulo/Desktop/Workspace/C/atividade-02",
+      "program": "c:/Users/Paulo/Desktop/Workspace/C/atividade-02/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
